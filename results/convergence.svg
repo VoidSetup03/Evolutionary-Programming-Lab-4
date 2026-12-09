@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="490" viewBox="0 0 820 490"><title>Сходимость: средняя лучшая ошибка</title>
+<rect width="820" height="490" fill="#fffdf8"/>
+<text x="60" y="38" font-family="Arial" font-size="23" fill="#25343d">Сходимость: средняя лучшая ошибка</text>
+<path d="M70 420H775 M70 420V65" stroke="#55616b" stroke-width="2"/>
+<path d="M70 420.0H775" stroke="#e7e5dc"/>
+<text x="58" y="424.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.000</text>
+<path d="M70 350.0H775" stroke="#e7e5dc"/>
+<text x="58" y="354.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.036</text>
+<path d="M70 280.0H775" stroke="#e7e5dc"/>
+<text x="58" y="284.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.072</text>
+<path d="M70 210.0H775" stroke="#e7e5dc"/>
+<text x="58" y="214.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.108</text>
+<path d="M70 140.0H775" stroke="#e7e5dc"/>
+<text x="58" y="144.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.144</text>
+<path d="M70 70.0H775" stroke="#e7e5dc"/>
+<text x="58" y="74.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.180</text>
+<text x="70.0" y="442" text-anchor="middle" font-family="Arial" font-size="12" fill="#55616b">0</text>
+<text x="210.0" y="442" text-anchor="middle" font-family="Arial" font-size="12" fill="#55616b">240</text>
+<text x="350.0" y="442" text-anchor="middle" font-family="Arial" font-size="12" fill="#55616b">480</text>
+<text x="490.0" y="442" text-anchor="middle" font-family="Arial" font-size="12" fill="#55616b">720</text>
+<text x="630.0" y="442" text-anchor="middle" font-family="Arial" font-size="12" fill="#55616b">960</text>
+<text x="770.0" y="442" text-anchor="middle" font-family="Arial" font-size="12" fill="#55616b">1200</text>
+<text x="425" y="475" text-anchor="middle" font-family="Arial" font-size="14" fill="#25343d">Число вычислений функции качества</text>
+<polyline points="87.5,125.1 128.3,183.9 186.7,217.2 245.0,232.3 303.3,240.6 361.7,245.6 420.0,250.7 478.3,255.1 536.7,257.9 595.0,261.6 653.3,262.9 711.7,264.7 770.0,265.8" fill="none" stroke="#287789" stroke-width="3"/>
+<polyline points="87.5,125.1 128.3,172.6 186.7,204.7 245.0,223.8 303.3,236.2 361.7,248.8 420.0,253.7 478.3,257.7 536.7,260.7 595.0,262.8 653.3,264.6 711.7,267.2 770.0,269.5" fill="none" stroke="#d65d47" stroke-width="3"/>
+<path d="M470 55h22" stroke="#287789" stroke-width="3"/>
+<text x="496" y="59" font-family="Arial" font-size="12" fill="#25343d">Обычный ГА</text>
+<path d="M620 55h22" stroke="#d65d47" stroke-width="3"/>
+<text x="646" y="59" font-family="Arial" font-size="12" fill="#25343d">Меметический ГА</text>
+</svg>

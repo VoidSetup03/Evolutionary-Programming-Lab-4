@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="490" viewBox="0 0 820 490"><title>Итоговая ошибка: 30 запусков каждого метода</title>
+<rect width="820" height="490" fill="#fffdf8"/>
+<text x="60" y="38" font-family="Arial" font-size="23" fill="#25343d">Итоговая ошибка: 30 запусков каждого метода</text>
+<path d="M70 420H775 M70 420V65" stroke="#55616b" stroke-width="2"/>
+<path d="M70 420.0H775" stroke="#e7e5dc"/>
+<text x="58" y="424.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.000</text>
+<path d="M70 350.0H775" stroke="#e7e5dc"/>
+<text x="58" y="354.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.023</text>
+<path d="M70 280.0H775" stroke="#e7e5dc"/>
+<text x="58" y="284.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.047</text>
+<path d="M70 210.0H775" stroke="#e7e5dc"/>
+<text x="58" y="214.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.070</text>
+<path d="M70 140.0H775" stroke="#e7e5dc"/>
+<text x="58" y="144.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.094</text>
+<path d="M70 70.0H775" stroke="#e7e5dc"/>
+<text x="58" y="74.0" text-anchor="end" font-family="Arial" font-size="12" fill="#55616b">0.117</text>
+<path d="M295 242.1V95.9" stroke="#287789" stroke-width="2"/>
+<rect x="263" y="153.9" width="64" height="59.6" fill="#287789" fill-opacity="0.3" stroke="#287789" stroke-width="2"/>
+<path d="M263 181.3H327" stroke="#287789" stroke-width="3"/>
+<circle cx="275" cy="242.1" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="292" cy="238.5" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="309" cy="237.3" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="285" cy="234.3" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="302" cy="229.3" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="278" cy="228.3" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="295" cy="223.4" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="312" cy="216.8" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="288" cy="204.0" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="305" cy="203.6" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="281" cy="199.8" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="298" cy="198.0" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="315" cy="195.9" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="291" cy="185.9" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="308" cy="183.5" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="284" cy="179.0" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="301" cy="176.7" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="277" cy="170.7" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="294" cy="170.0" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="311" cy="166.6" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="287" cy="157.4" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="304" cy="154.5" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="280" cy="153.8" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="297" cy="153.4" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="314" cy="150.2" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="290" cy="149.2" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="307" cy="147.3" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="283" cy="119.3" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="300" cy="117.4" r="3" fill="#287789" fill-opacity="0.6"/>
+<circle cx="276" cy="95.9" r="3" fill="#287789" fill-opacity="0.6"/>
+<text x="295" y="460" text-anchor="middle" font-family="Arial" font-size="15" fill="#25343d">Обычный ГА</text>
+<path d="M550 256.7V113.7" stroke="#d65d47" stroke-width="2"/>
+<rect x="518" y="160.8" width="64" height="47.3" fill="#d65d47" fill-opacity="0.3" stroke="#d65d47" stroke-width="2"/>
+<path d="M518 201.2H582" stroke="#d65d47" stroke-width="3"/>
+<circle cx="530" cy="256.7" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="547" cy="247.0" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="564" cy="234.4" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="540" cy="227.5" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="557" cy="215.6" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="533" cy="210.1" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="550" cy="209.8" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="567" cy="208.8" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="543" cy="206.0" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="560" cy="205.5" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="536" cy="204.7" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="553" cy="203.4" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="570" cy="202.8" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="546" cy="202.0" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="563" cy="201.6" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="539" cy="200.8" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="556" cy="197.0" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="532" cy="181.2" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="549" cy="180.6" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="566" cy="172.5" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="542" cy="168.9" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="559" cy="163.0" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="535" cy="160.1" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="552" cy="157.1" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="569" cy="156.8" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="545" cy="150.6" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="562" cy="142.8" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="538" cy="140.0" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="555" cy="131.5" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<circle cx="531" cy="113.7" r="3" fill="#d65d47" fill-opacity="0.6"/>
+<text x="550" y="460" text-anchor="middle" font-family="Arial" font-size="15" fill="#25343d">Меметический ГА</text>
+</svg>

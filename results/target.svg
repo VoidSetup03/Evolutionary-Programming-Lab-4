@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
+<title>Образец</title>
+<rect width="384" height="384" fill="rgb(246, 239, 222)"/>
+<rect x="32" y="48" width="208" height="288" fill="rgb(31, 70, 82)"/>
+<circle cx="280.0" cy="136.0" r="96" fill="rgb(223, 98, 72)"/>
+<rect x="96" y="256" width="240" height="64" fill="rgb(234, 189, 77)"/>
+<circle cx="136.0" cy="136.0" r="48" fill="rgb(71, 124, 137)"/>
+<rect x="272" y="240" width="64" height="112" fill="rgb(35, 48, 62)"/>
+</svg>
